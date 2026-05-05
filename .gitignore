@@ -1,0 +1,40 @@
+# Android Studio defaults (原有)
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 补充: 签名密钥 (Public 仓库必须)
+*.jks
+*.keystore
+*.key
+release.keystore
+keystore.properties
+signing.properties
+
+# 补充: IDE/OS
+.vscode/
+*.swp
+
+# 补充: build 产物
+app/build/
+app/release/
+app/debug/
+
+# 补充: log
+*.log
+
+# 补充: env/secrets
+.env
+secrets/

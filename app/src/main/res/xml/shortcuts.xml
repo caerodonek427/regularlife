@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <capability android:name="actions.intent.CREATE_REMINDER">
+        <intent
+            android:action="com.wanglei.regularlife.ACTION_VOICE_CREATE"
+            android:targetPackage="com.wanglei.regularlife"
+            android:targetClass="com.wanglei.regularlife.MainActivity">
+            <parameter
+                android:name="reminder.name"
+                android:key="title" />
+            <parameter
+                android:name="reminder.date"
+                android:key="date" />
+            <parameter
+                android:name="reminder.time"
+                android:key="time" />
+        </intent>
+    </capability>
+
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.wanglei.regularlife"
+            android:targetClass="com.wanglei.regularlife.MainActivity" />
+    </capability>
+
+</shortcuts>
